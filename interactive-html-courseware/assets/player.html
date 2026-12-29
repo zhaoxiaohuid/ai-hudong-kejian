@@ -1,0 +1,210 @@
+<!DOCTYPE html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>课件</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#071228;overflow:hidden;font-family:"Microsoft YaHei","PingFang SC",sans-serif;-webkit-font-smoothing:antialiased}button,input{font:inherit}button{cursor:pointer;color:inherit;border:0;background:transparent;padding:0}button:focus-visible,a:focus-visible{outline:4px solid #ef9941;outline-offset:4px}button:disabled{opacity:.34;cursor:default}button:hover:enabled{filter:brightness(1.12)}#app{position:absolute;top:50%;left:50%;width:1440px;height:810px;transform-origin:center;overflow:hidden;background:var(--bg);color:var(--ink);--bg:#f6f8fc;--ink:#0c2143;--sub:#47607c;--a:#1858db;--line:#c7d5e8;--tint:#e7eefb;--paper:white;--alt:#007e78;--hot:#b6570b;--solid:#fff;touch-action:pan-y}
+#app.dark{--bg:#07152e;--ink:#f2f7ff;--sub:#b0c7e5;--a:#6fddff;--line:#294466;--tint:#123053;--paper:#0c2240;--alt:#8aefd2;--hot:#ffbf75;--solid:#07152e;background:radial-gradient(ellipse at 78% 50%,#102f59,transparent 63%),var(--bg)}
+header,footer,.row,.tools,.tabs,.nav,.brand{display:flex;align-items:center}header,footer{position:absolute;left:68px;right:68px;justify-content:space-between;z-index:3}header{top:0;height:85px;font-size:19px;font-weight:600;border-bottom:1px solid var(--line)}.brand{gap:16px}.sig{display:flex;align-items:center;gap:4px;transform:skew(-19deg);height:30px}.sig b{width:7px;height:20px;background:var(--a)}.sig b:nth-child(2){height:29px}.sig b:last-child{height:14px;background:var(--alt)}.sep{margin:0 5px;color:var(--line)}#sect{color:var(--sub);font-weight:500}.chap{color:var(--a);font:700 21px Consolas,monospace;margin-right:12px}
+main{position:absolute;inset:85px 68px 83px}section{position:absolute;inset:0;animation:enter .44s cubic-bezier(.18,.78,.22,1)}@keyframes enter{from{opacity:.1;transform:translateY(13px)}}@keyframes grow{from{transform:scaleX(0)}}@keyframes pop{from{opacity:0;transform:translateY(9px)}}@keyframes pulse{50%{opacity:.45}}@keyframes scan{from{top:0}to{top:100%}}
+h1,h2,h3,p{margin:0}h1{font-size:54px;line-height:1.28;letter-spacing:-1px;font-weight:750;margin:38px 0 13px}h2{font-size:40px;line-height:1.35}h3{font-size:30px;line-height:1.5}p,.p{font-size:27px;line-height:1.65}small,.small{font-size:20px;line-height:1.55;color:var(--sub)}strong,.a{color:var(--a)}.alt{color:var(--alt)}.hot{color:var(--hot)}.sub{color:var(--sub)}.mono{font-family:Consolas,monospace;font-weight:bold;letter-spacing:1px}.label{font-size:19px;font-weight:700;letter-spacing:1px;color:var(--a)}.lead{color:var(--sub);font-size:25px}.row{gap:34px}.row>*{min-width:0}.col{display:flex;flex-direction:column;gap:20px;justify-content:center}.space{justify-content:space-between}.flex{flex:1}.full{height:100%}.btn,.tab,.go,.chip{display:inline-flex;justify-content:center;align-items:center;gap:11px;border-radius:10px;font-weight:600;font-size:22px;padding:13px 23px;line-height:1.45;transition:.2s}.btn,.tab.on,.chip.on{color:var(--solid);background:var(--a)}.tab,.go,.chip{background:var(--tint);color:var(--ink)}.tab:hover,.go:hover,.chip:hover{box-shadow:inset 0 0 0 2px var(--a)}.tabs{gap:12px}.tabs .tab{flex:1;white-space:nowrap}.rule{height:1px;background:var(--line);margin:4px 0}.note{border-left:5px solid var(--a);padding:3px 0 3px 22px;font-size:24px;line-height:1.65}.info{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:34px}.appear{animation:pop .36s ease-out}.picture{display:block;object-fit:cover;border-radius:16px}.center{text-align:center}.relative{position:relative}.flow{font-size:33px;color:var(--a);font-weight:bold}.muted{color:var(--sub)}.footline{position:absolute;bottom:27px;left:0;right:0}.net{height:100%;width:100%;cursor:grab;touch-action:none;display:block}.net:active{cursor:grabbing}
+footer{height:83px;bottom:0;border-top:1px solid var(--line);gap:22px}footer button{display:flex;align-items:center;justify-content:center;gap:7px;height:48px;min-width:48px;font-size:19px;border-radius:9px;white-space:nowrap}footer button:hover:enabled,.listrow:hover{background:var(--tint);color:var(--a)}.tools,.nav{gap:13px}.tools button{padding:0 8px}svg{display:block}footer svg{width:23px;height:23px}#pos{width:116px;font-size:20px;text-align:center;font-family:Consolas,monospace}#pos b{font-size:27px;color:var(--a)}#prev,#next{border:1px solid var(--line)}#next{color:var(--solid);background:var(--a)}#bar{display:flex;gap:5px;flex:1;margin:0 22px}#bar button{flex:1;min-width:0;height:32px}#bar button:after{content:"";height:5px;width:100%;background:var(--line);border-radius:5px}#bar button.past:after{background:var(--a);opacity:.5}#bar button.now:after,#bar button:hover:after{background:var(--a);height:9px}.modal{z-index:10;position:absolute;inset:0;display:grid;place-items:center;background:#030e24a8;backdrop-filter:blur(8px)}[hidden]{display:none!important}.window{width:1160px;background:var(--bg);border:1px solid var(--line);border-radius:24px;max-height:740px;padding:38px 46px;overflow:auto}.window a{color:var(--a)}.listrow{display:flex;gap:16px;align-items:center;text-align:left;width:100%;padding:13px;font-size:22px;border-bottom:1px solid var(--line)}.listrow.on{color:var(--a);font-weight:700;background:var(--tint)}.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px 26px}.window p{font-size:23px;margin:15px 0}.window h3{margin-top:20px}.window .row{margin-bottom:17px}.window .small{font-size:19px}
+#guide{display:flex;align-items:center;gap:12px;min-width:223px;padding-left:4px;white-space:nowrap}
+#stepNo{font-size:18px;font-weight:700;color:var(--a);background:var(--tint);border-radius:7px;padding:8px 12px}
+#hintNext{color:var(--sub);font-size:17px;line-height:1.4}
+#bar{margin:0 6px;gap:4px}.tools{gap:7px}footer{gap:14px}
+.window p{margin:10px 0;font-size:22px}.window h3{margin-top:12px}
+
+#bar{min-width:0;gap:2px}#bar button{width:0}#guide{min-width:212px}
+#hintNext{max-width:220px;white-space:normal}
+#course,#unit,#sect{max-width:590px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+#unit{max-width:320px}#sect{max-width:325px}
+.lesson{display:flex;flex-direction:column;padding-bottom:28px;gap:20px}
+.lesson h1{margin:32px 0 0}.scene{flex:1;min-height:0;gap:48px}
+.scene p,.window p{white-space:pre-wrap}.scene pre{font:24px/1.55 Consolas,monospace;white-space:pre-wrap}
+.scene img{width:100%;max-height:386px;object-fit:contain}
+.scene .text{max-width:1000px}.scene .text p{margin-top:18px;font-size:32px}
+.choices{display:grid;gap:16px;grid-template-columns:1fr 1fr}.choices button{justify-content:flex-start;text-align:left}
+.feedback{min-height:94px}.frozen *{animation-play-state:paused!important}
+@media(prefers-reduced-motion:reduce){*{animation-duration:0s!important;transition:none!important}}
+@@STYLE@@
+</style><body>
+<div id="app"><header><div class="brand"><div class="sig"><b></b><b></b><b></b></div><span id="course"></span><span class="sep">/</span><span class="sub"><span id="unit"></span></span></div><div id="sect"></div></header><main id="stage"></main><footer><div class="tools" id="tool"></div><div id="bar"></div><div id="guide" aria-live="polite" title="当前讲解进度和下次按键的动作"><span id="stepNo"></span><span id="hintNext"></span></div><div class="nav"><button id="prev" title="上一整页"></button><div id="pos"></div><button id="next" title="下一整页"></button></div></footer><div class="modal" hidden><div class="window" role="dialog" aria-modal="true" aria-label="课件面板"></div></div></div>
+<script>
+'use strict';
+const course=@@COURSE@@,media=@@MEDIA@@,views={};
+@@VIEWS@@
+const $=s=>document.querySelector(s),app=$('#app'),main=$('main'),modal=$('.modal'),win=$('.window')
+const pages=course.pages, states=pages.map(()=>({i:0})), byNo=n=>pages.findIndex(p=>p.no===Number(n))
+let at=Math.max(0,byNo(location.hash.slice(1))),paused=false,overlay='',restore,drag,swipe,release,controller
+const current=()=>pages[at], state=()=>states[at], frozen=()=>paused||!!overlay
+const esc=v=>String(v??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+const icon=(d)=>'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="'+d+'"/></svg>'
+const ic={prev:'M15 5l-7 7 7 7',next:'M9 5l7 7-7 7',menu:'M3 5h3v3H3zM3 15h3v3H3zM11 6h10M11 16h10',info:'M5 3h14v18H5zM9 8h6M9 12h6M9 16h3',pause:'M7 4v16M17 4v16',play:'M6 4l13 8-13 8z',reset:'M3 5v6h6M3 11a9 9 0 1 1 2 7',full:'M3 9V3h6M15 3h6v6M21 15v6h-6M9 21H3v-6'}
+function toolbar(){let opts=[['menu','目录','O'],['info','讲解','I'],['pause',paused?'继续':'暂停','P'],['reset','复位','R'],['full',document.fullscreenElement?'退出':'全屏','F']];$('#tool').innerHTML=opts.map(([id,t,k])=>'<button title="'+t+' · '+k+'" onclick="act(\''+id+'\')">'+icon(ic[paused&&id==='pause'?'play':id])+t+'</button>').join('')}
+function fit(){let s=Math.min(innerWidth/1440,innerHeight/810);if(document.fullscreenElement===app){app.style.cssText='width:1440px!important;height:810px!important;inset:50% auto auto 50%!important;transform:translate(-50%,-50%) scale('+s+')!important'}else app.style.cssText='transform:translate(-50%,-50%) scale('+s+')'}
+addEventListener('resize',fit);document.addEventListener('fullscreenchange',()=>{fit();toolbar()});fit()
+
+document.title=[course.title,course.unit,pages[0].no+'–'+pages.at(-1).no].filter(Boolean).join(' · ')
+$('#course').textContent=course.title
+$('#unit').textContent=course.unit
+$('.sep').hidden=!course.unit
+for(const key of ['prev','next']){
+  $('#'+key).innerHTML=icon(ic[key])
+  $('#'+key).onclick=()=>go(at+(key==='prev'?-1:1))
+}
+$('#bar').innerHTML=pages.map(p=>'<button title="'+p.no+' · '+esc(p.title)+'" data-jump="'+p.no+'"></button>').join('')
+$('#bar').onclick=e=>{if(e.target.dataset.jump)jump(e.target.dataset.jump)}
+function indicator(){
+  const p=current(),i=state().i
+  main.dataset.page=p.no; main.dataset.step=i+1; main.dataset.count=p.steps.length
+  $('#stepNo').textContent=(i+1)+' / '+p.steps.length
+  $('#hintNext').textContent=p.steps[i+1]?'→ '+p.steps[i+1].label:at===pages.length-1?'本节结束':'→ 下一页'
+}
+function freeze(){
+  app.classList.toggle('frozen',frozen())
+  if(frozen())main.querySelectorAll('audio,video').forEach(m=>m.pause())
+}
+function closePanel(){
+  if(!overlay)return
+  overlay='';modal.hidden=true
+  for(const el of app.children)el.inert=false
+  win.replaceChildren()
+  freeze()
+  if(restore?.isConnected)restore.focus({preventScroll:true})
+}
+function panel(id,content){
+  if(overlay===id)return closePanel()
+  if(!overlay)restore=document.activeElement
+  overlay=id;freeze()
+  const p=current()
+  if(id==='menu'){
+    content='<div class="grid">'+pages.map(item=>'<button class="listrow '+(item===p?'on':'')+'" data-jump="'+item.no+'"><strong>'+item.no+'</strong>'+esc(item.title)+'</button>').join('')+'</div>'
+  }else if(id==='info'){
+    content='<p>'+esc(p.notes||p.title)+'</p><div class="rule"></div><p>前进 / 后退逐步讲解，Shift 加翻页键或底栏箭头整页切换。Home / End 到首末页。</p><p>O 目录　I 讲解　P 暂停动画　R 本页复位　F 全屏　Esc 关闭面板</p>'
+  }
+  win.innerHTML='<div class="row space"><h2>'+({menu:'目录',info:'课堂讲解',image:'原图',help:'全屏提示'})[id]+'</h2><button class="go" data-close>关闭 Esc</button></div>'+content
+  for(const el of app.children)el.inert=el!==modal
+  modal.hidden=false;win.scrollTop=0;win.querySelector('button').focus()
+  win.querySelector('.on')?.scrollIntoView({block:'nearest'})
+}
+modal.onclick=e=>{
+  const b=e.target.closest('button')
+  if(e.target===modal||b?.hasAttribute('data-close'))closePanel()
+  else if(b?.dataset.jump)jump(b.dataset.jump)
+}
+async function act(id){
+  if(id==='info'||id==='menu')return panel(id)
+  if(overlay)return
+  if(id==='pause'){paused=!paused;freeze();toolbar()}
+  if(id==='reset'){states[at]={i:0};render()}
+  if(id==='full'){
+    try{if(document.fullscreenElement)await document.exitFullscreen();else await document.documentElement.requestFullscreen()}
+    catch{panel('help','<p>请使用浏览器菜单进入全屏，Windows 可按 F11。</p>')}
+  }
+}
+function go(index,i){
+  if(!pages[index])return
+  closePanel();at=index
+  if(i!==undefined)state().i=i
+  render()
+}
+function jump(no){const index=byNo(no);if(index>=0)go(index)}
+function select(i,redraw=true){
+  if(!Number.isInteger(i)||!current().steps[i])throw Error('无效步骤 '+i)
+  state().i=i
+  if(redraw)render();else indicator()
+}
+function advance(delta,whole=false){
+  if(overlay||drag!=null)return
+  if(whole)return go(at+delta)
+  if(controller?.beforeAdvance?.(delta)===true)return
+  const i=state().i+delta
+  if(current().steps[i])return select(i)
+  const other=pages[at+delta]
+  if(other)go(at+delta,delta>0?0:other.steps.length-1)
+}
+function standard({root,page:p,state:s,step:t}){
+  const q=p.quiz
+  root.classList.add('lesson')
+  root.innerHTML='<h1>'+esc(p.title)+'</h1>'
+  if(q){
+    root.insertAdjacentHTML('beforeend','<div class="col flex"><p>'+esc(p.steps[0].body)+'</p><div class="choices">'+q.choices.map((c,i)=>'<button class="tab '+(s.i&&q.answer===i?'on':'')+'">'+String.fromCharCode(65+i)+'　'+esc(c)+'</button>').join('')+'</div><p class="feedback note" aria-live="polite"></p></div><div><button class="go">'+(s.i?'重新提问':'查看解析')+'</button></div>')
+    const fb=root.querySelector('.feedback')
+    fb.textContent=s.i?'参考答案 '+String.fromCharCode(65+q.answer)+'　'+q.why:'请先做出判断。'
+    root.querySelectorAll('.choices button').forEach((b,i)=>{
+      b.disabled=!!s.i
+      b.onclick=()=>{if(i===q.answer)select(1);else fb.textContent=q.hint||'再想一想，或按前进查看解析。'}
+    })
+    root.querySelector('.go').onclick=()=>select(s.i?0:1)
+    return
+  }
+  const thumb=t.image?'<button class="flex" title="放大图片"><img alt="'+esc(t.alt)+'" src="'+media[t.image]+'"></button>':''
+  root.insertAdjacentHTML('beforeend','<div class="row scene"><div class="flex text"><h3 class="a">'+esc(t.label)+'</h3><p>'+esc(t.body)+'</p>'+(t.code?'<pre>'+esc(t.code)+'</pre>':'')+'</div>'+thumb+'</div>')
+  if(t.image)root.querySelector('.scene button').onclick=()=>panel('image','<img style="display:block;width:100%;max-height:560px;object-fit:contain" alt="'+esc(t.alt)+'" src="'+media[t.image]+'">')
+  if(p.steps.length>1){
+    const tabs=document.createElement('div');tabs.className='tabs'
+    p.steps.forEach((step,i)=>{
+      const b=document.createElement('button');b.className='tab'+(s.i===i?' on':'')
+      b.textContent=step.tab||step.label;b.onclick=()=>select(i);tabs.append(b)
+    })
+    root.append(tabs)
+  }
+  if(t.review&&byNo(t.review)>=0){
+    const b=document.createElement('button');b.className='go';b.textContent='回看第 '+t.review+' 页'
+    b.onclick=()=>jump(t.review);root.querySelector('.text').append(b)
+  }
+}
+function render(){
+  main.querySelectorAll('video,audio').forEach(el=>el.pause())
+  release?.abort();controller?.dispose?.();controller=null
+  release=new AbortController()
+  const page=current(),s=state(),root=document.createElement('section')
+  main.replaceChildren(root);app.classList.toggle('dark',!!page.dark)
+  $('#sect').textContent=page.section||''
+  $('#pos').innerHTML='<b>'+page.no+'</b> / '+pages.at(-1).no
+  $('#prev').disabled=!at;$('#next').disabled=at===pages.length-1
+  Array.from($('#bar').children).forEach((b,i)=>b.className=i===at?'now':i<at?'past':'')
+  controller=(views[page.no]||standard)({root,page,state:s,step:page.steps[s.i],select,media,jump,
+    hasPage:n=>byNo(n)>=0,esc,frozen,signal:release.signal})
+  indicator();freeze()
+}
+
+const nav=['pagedown','pageup','arrowup','arrowdown','arrowleft','arrowright',' ','home','end']
+let pointerControl=false
+const controls='button,a,input,textarea,select,video,audio,canvas,[contenteditable],[data-drag]'
+document.addEventListener('pointerdown',e=>{
+  pointerControl=!!e.target.closest(controls);swipe=null
+  if(e.target.closest('input[type=range],canvas,[data-drag]'))drag=e.pointerId
+  if(e.pointerType==='touch'&&!pointerControl&&!overlay&&main.contains(e.target))
+    swipe=[e.pointerId,e.clientX,e.clientY]
+},true)
+function finish(e){
+  if(e.pointerId===drag){
+    drag=null
+    if(document.activeElement?.matches('input[type=range]'))document.activeElement.blur()
+  }
+  if(swipe?.[0]===e.pointerId){
+    let dx=e.clientX-swipe[1],dy=e.clientY-swipe[2];swipe=null
+    if(e.type==='pointerup'&&Math.abs(dx)>64&&Math.abs(dx)>2*Math.abs(dy))advance(dx>0?-1:1,true)
+  }
+}
+addEventListener('pointerup',finish,true);addEventListener('pointercancel',finish,true)
+addEventListener('blur',()=>{swipe=drag=null})
+addEventListener('keydown',e=>{
+  if(e.defaultPrevented||e.altKey||e.ctrlKey||e.metaKey||e.isComposing)return
+  const k=e.key.toLowerCase(),target=e.target
+  if(k==='tab')pointerControl=false
+  if(k==='escape'&&overlay){e.preventDefault();closePanel();return}
+  if(target.isContentEditable||target.matches('textarea,select,input:not([type=range])'))return
+  if(drag!=null){if(nav.includes(k))e.preventDefault();return}
+  if(k==='o'||k==='i'){if(!e.repeat)act(k==='o'?'menu':'info');return}
+  if(overlay)return
+  if(target.matches('input[type=range]')&&k.startsWith('arrow'))return
+  if(k===' '&&target.closest('button,a,video,audio')&&!pointerControl)return
+  if(nav.includes(k)){
+    e.preventDefault();if(e.repeat)return
+    document.activeElement?.blur()
+    if(k==='home'||k==='end')go(k==='home'?0:pages.length-1)
+    else advance(['pagedown','arrowdown','arrowright',' '].includes(k)?1:-1,e.shiftKey)
+  }else if(!e.repeat&&['r','f','p'].includes(k))act(({r:'reset',f:'full',p:'pause'})[k])
+})
+toolbar();render()
+</script></body></html>

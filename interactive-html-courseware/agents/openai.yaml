@@ -1,0 +1,4 @@
+interface:
+  display_name: "交互式 HTML 教学课件"
+  short_description: "将 PPT 逐页改造成离线交互课件，支持翻页笔与鼠标混用、分批续做和合并验收"
+  default_prompt: "使用 $interactive-html-courseware 逐页改造指定范围的 PPT，保留原页码，制作可离线全屏放映的 HTML 课件并验证翻页笔和鼠标混用。"
